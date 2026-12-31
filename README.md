@@ -3,16 +3,21 @@ Source addresses are cut to their network. Request bodies and headers are not li
 
 # Honeypot report
 
-Requests: 101. Unreadable lines: 0.
+Requests: 106. Unreadable lines: 0.
 
 ## Bait chain
 
-Networks that requested `/.env`: 0. Networks that sent the bait password: 0 (none).
+Networks that requested `/.env`: 1. Networks that sent the bait password: 0 (none).
 
 ## Latest requests
 
 | Time (UTC) | Network | Method | Path | Category |
 |---|---|---|---|---|
+| 2026-12-31T04:59:13 | 149.245.193.0/24 | `GET` | `/` | Other scan |
+| 2026-12-31T04:45:01 | 172.239.71.0/24 | `GET` | `/` | Other scan |
+| 2026-12-31T04:36:51 | 45.33.14.0/24 | `GET` | `/` | Other scan |
+| 2026-12-31T04:26:50 | 45.194.92.0/24 | `GET` | `/` | Other scan |
+| 2026-12-31T04:05:16 | 45.148.10.0/24 | `GET` | `/.env` | Secret hunting |
 | 2026-12-31T03:42:56 | 35.210.141.0/24 | `GET` | `/` | Other scan |
 | 2026-12-31T03:42:56 | 45.33.80.0/24 | `GET` | `/` | Other scan |
 | 2026-12-31T03:42:02 | 69.164.217.0/24 | `GET` | `/` | Other scan |
@@ -28,27 +33,23 @@ Networks that requested `/.env`: 0. Networks that sent the bait password: 0 (non
 | 2026-12-31T02:36:18 | 134.122.51.0/24 | `GET` | `/` | Other scan |
 | 2026-12-31T02:19:03 | 68.183.45.0/24 | `GET` | `/favicon.ico` | Other scan |
 | 2026-12-31T02:19:02 | 68.183.45.0/24 | `GET` | `/` | Other scan |
-| 2026-12-31T02:16:17 | 40.74.210.0/24 | `GET` | `/` | Other scan |
-| 2026-12-31T02:03:02 | 185.242.226.0/24 | `GET` | `/` | Other scan |
-| 2026-12-31T01:57:17 | 45.194.92.0/24 | `GET` | `/` | Other scan |
-| 2026-12-31T01:43:04 | 172.236.228.0/24 | `GET` | `/` | Other scan |
-| 2026-12-31T01:38:07 | 98.89.33.0/24 | `GET` | `/` | Other scan |
 
 ## Attack categories
 
 | Category (ATT&CK) | Requests |
 |---|---|
-| Other scan (T1595) | 65 |
+| Other scan (T1595) | 69 |
 | Non-HTTP probe (T1595) | 15 |
 | CMS or admin probe (T1595.003) | 12 |
 | MCP server probe (T1595.003) | 8 |
 | Command injection (T1190) | 1 |
+| Secret hunting (T1552.001) | 1 |
 
 ## Top paths
 
 | Path | Requests |
 |---|---|
-| `/` | 45 |
+| `/` | 49 |
 | `/boaform/adminformLogout//boaform/admin/login.asp` | 11 |
 | `/favicon.ico` | 7 |
 | `/api/v1/version` | 4 |
@@ -68,12 +69,12 @@ Networks that requested `/.env`: 0. Networks that sent the bait password: 0 (non
 
 | User agent | Requests |
 |---|---|
-| `Mozilla/5.0` | 18 |
+| `Mozilla/5.0` | 19 |
 | `-` | 18 |
 | `Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)` | 15 |
-| `Mozilla/5.0 (Macintosh; Intel Mac OS X 13_1) AppleWebKit/537.36 (KHTML, like Gec` | 11 |
+| `Mozilla/5.0 (Macintosh; Intel Mac OS X 13_1) AppleWebKit/537.36 (KHTML, like Gec` | 12 |
 | `Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko)` | 11 |
-| `Mozilla/5.0 zgrab/0.x` | 7 |
+| `Mozilla/5.0 zgrab/0.x` | 8 |
 | `Hello from Palo Alto Networks, find out more about our scans in https://docs-cor` | 3 |
 | `visionheight.com/scan Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Chrome/126` | 3 |
 | `Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126` | 2 |
@@ -94,6 +95,7 @@ Networks that requested `/.env`: 0. Networks that sent the bait password: 0 (non
 | 3.129.187.0/24 | 6 |
 | 65.49.1.0/24 | 6 |
 | 172.236.228.0/24 | 4 |
+| 45.194.92.0/24 | 3 |
 | 120.48.101.0/24 | 3 |
 | 172.104.11.0/24 | 3 |
 | 209.38.81.0/24 | 3 |
@@ -102,12 +104,11 @@ Networks that requested `/.env`: 0. Networks that sent the bait password: 0 (non
 | 198.235.24.0/24 | 2 |
 | 2.26.172.0/24 | 2 |
 | 3.111.4.0/24 | 2 |
-| 205.210.31.0/24 | 2 |
 
 ## Requests per day
 
 | Day | Requests |
 |---|---|
 | 2026-12-30 | 72 |
-| 2026-12-31 | 29 |
+| 2026-12-31 | 34 |
 
