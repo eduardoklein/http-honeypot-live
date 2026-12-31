@@ -3,7 +3,7 @@ Source addresses are cut to their network. Request bodies and headers are not li
 
 # Honeypot report
 
-Requests: 224. Unreadable lines: 0.
+Requests: 232. Unreadable lines: 0.
 
 ## Bait chain
 
@@ -13,6 +13,14 @@ Networks that requested `/.env`: 1. Networks that sent the bait password: 0 (non
 
 | Time (UTC) | Network | Method | Path | Category |
 |---|---|---|---|---|
+| 2026-12-31T11:50:09 | 139.59.58.0/24 | `GET` | `/aab8` | Other scan |
+| 2026-12-31T11:50:08 | 139.59.58.0/24 | `GET` | `/aaa9` | Other scan |
+| 2026-12-31T11:49:42 | 185.247.137.0/24 | `GET` | `/` | Other scan |
+| 2026-12-31T11:34:34 | 3.74.234.0/24 | `POST` | `/client/login` | Other scan |
+| 2026-12-31T11:34:17 | 66.228.53.0/24 | `GET` | `/` | Other scan |
+| 2026-12-31T11:17:57 | 43.163.26.0/24 | `GET` | `/api/v1/version` | Other scan |
+| 2026-12-31T11:17:56 | 43.163.26.0/24 | `GET` | `/@vite/client` | Other scan |
+| 2026-12-31T11:11:03 | 35.189.223.0/24 | `GET` | `/` | Other scan |
 | 2026-12-31T10:48:07 | 147.182.243.0/24 | `GET` | `/favicon.ico` | Other scan |
 | 2026-12-31T10:48:06 | 147.182.243.0/24 | `GET` | `/` | Other scan |
 | 2026-12-31T10:35:29 | 172.236.228.0/24 | `GET` | `/` | Other scan |
@@ -25,20 +33,12 @@ Networks that requested `/.env`: 1. Networks that sent the bait password: 0 (non
 | 2026-12-31T09:59:09 | 46.151.178.0/24 | `GET` | `/ews/exchange.asmx` | Other scan |
 | 2026-12-31T09:59:09 | 46.151.178.0/24 | `GET` | `/autodiscover/autodiscover.xml` | Other scan |
 | 2026-12-31T09:59:09 | 46.151.178.0/24 | `GET` | `/` | Other scan |
-| 2026-12-31T09:48:21 | 2.26.172.0/24 | `GET` | `/` | Other scan |
-| 2026-12-31T09:48:21 | 2.26.172.0/24 | `GET` | `/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest` | Other scan |
-| 2026-12-31T09:47:40 | 77.239.124.0/24 | `GET` | `/index.htm` | Other scan |
-| 2026-12-31T09:40:48 | 147.182.230.0/24 | `GET` | `/favicon.ico` | Other scan |
-| 2026-12-31T09:40:48 | 147.182.230.0/24 | `GET` | `/` | Other scan |
-| 2026-12-31T09:35:22 | 45.33.80.0/24 | `GET` | `/` | Other scan |
-| 2026-12-31T09:34:06 | 45.33.14.0/24 | `` | `????u???q??o?` | Non-HTTP probe |
-| 2026-12-31T09:33:29 | 45.33.14.0/24 | `GET` | `/` | Other scan |
 
 ## Attack categories
 
 | Category (ATT&CK) | Requests |
 |---|---|
-| Other scan (T1595) | 133 |
+| Other scan (T1595) | 141 |
 | Non-HTTP probe (T1595) | 59 |
 | CMS or admin probe (T1595.003) | 17 |
 | MCP server probe (T1595.003) | 12 |
@@ -49,19 +49,19 @@ Networks that requested `/.env`: 1. Networks that sent the bait password: 0 (non
 
 | Path | Requests |
 |---|---|
-| `/` | 85 |
+| `/` | 88 |
 | `/favicon.ico` | 15 |
 | `/boaform/adminformLogout//boaform/admin/login.asp` | 13 |
-| `/api/v1/version` | 4 |
+| `/api/v1/version` | 5 |
 | `/api/mcp` | 3 |
 | `/mcp/` | 3 |
 | `/mcp` | 3 |
 | `/sse` | 3 |
+| `/@vite/client` | 3 |
 | `/cgi-bin/luci/;stok=/locale?form=country` | 2 |
 | `/robots.txt` | 2 |
 | `/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest` | 2 |
 | `/graphql` | 2 |
-| `/@vite/client` | 2 |
 | `???&!??????Cookie: mstshash=` | 2 |
 | `????` | 2 |
 
@@ -70,11 +70,11 @@ Networks that requested `/.env`: 1. Networks that sent the bait password: 0 (non
 | User agent | Requests |
 |---|---|
 | `-` | 71 |
-| `Mozilla/5.0` | 22 |
+| `Mozilla/5.0` | 24 |
 | `Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)` | 22 |
-| `Mozilla/5.0 (Macintosh; Intel Mac OS X 13_1) AppleWebKit/537.36 (KHTML, like Gec` | 18 |
+| `Mozilla/5.0 (Macintosh; Intel Mac OS X 13_1) AppleWebKit/537.36 (KHTML, like Gec` | 19 |
+| `Mozilla/5.0 zgrab/0.x` | 17 |
 | `Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko)` | 17 |
-| `Mozilla/5.0 zgrab/0.x` | 15 |
 | `Go-http-client/1.1` | 9 |
 | `Mozilla/5.0 (compatible; GenomeCrawlerd/1.0; +https://www.nokia.com/genomecrawle` | 8 |
 | `Mozilla/5.0 (compatible; Odin; https://docs.getodin.com/)` | 5 |
@@ -109,6 +109,6 @@ Networks that requested `/.env`: 1. Networks that sent the bait password: 0 (non
 
 | Day | Requests |
 |---|---|
-| 2026-12-31 | 152 |
+| 2026-12-31 | 160 |
 | 2026-12-30 | 72 |
 
