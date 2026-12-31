@@ -3,7 +3,7 @@ Source addresses are cut to their network. Request bodies and headers are not li
 
 # Honeypot report
 
-Requests: 700. Unreadable lines: 0.
+Requests: 706. Unreadable lines: 0.
 
 ## Bait chain
 
@@ -13,6 +13,12 @@ Networks that requested `/.env`: 3. Networks that sent the bait password: 0 (non
 
 | Time (UTC) | Network | Method | Path | Category |
 |---|---|---|---|---|
+| 2026-12-31T22:54:55 | 173.249.37.0/24 | `GET` | `/` | Home page visit |
+| 2026-12-31T22:54:54 | 173.249.37.0/24 | `GET` | `/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest` | Product fingerprinting |
+| 2026-12-31T22:34:25 | 104.237.145.0/24 | `GET` | `/` | Home page visit |
+| 2026-12-31T22:28:47 | 157.245.245.0/24 | `GET` | `/favicon.ico` | Home page visit |
+| 2026-12-31T22:28:46 | 157.245.245.0/24 | `GET` | `/` | Home page visit |
+| 2026-12-31T22:28:22 | 157.245.245.0/24 | `GET` | `/robots.txt` | Home page visit |
 | 2026-12-31T21:46:42 | 172.236.228.0/24 | `` | `????` | TLS on the HTTP port |
 | 2026-12-31T21:46:41 | 172.236.228.0/24 | `` | `????` | TLS on the HTTP port |
 | 2026-12-31T21:35:28 | 172.235.41.0/24 | `GET` | `/` | Home page visit |
@@ -27,12 +33,6 @@ Networks that requested `/.env`: 3. Networks that sent the bait password: 0 (non
 | 2026-12-31T19:58:26 | 172.232.108.0/24 | `GET` | `/` | Home page visit |
 | 2026-12-31T19:43:58 | 45.148.10.0/24 | `GET` | `/.env` | Secret hunting |
 | 2026-12-31T19:42:26 | 66.228.53.0/24 | `GET` | `/` | Home page visit |
-| 2026-12-31T19:42:02 | 45.79.115.0/24 | `` | `OPTIONS / RTSP/1.0` | Other protocol probe |
-| 2026-12-31T19:20:17 | 45.79.181.0/24 | `GET` | `/` | Home page visit |
-| 2026-12-31T19:05:15 | 45.194.92.0/24 | `GET` | `/` | Home page visit |
-| 2026-12-31T17:51:32 | 20.14.94.0/24 | `GET` | `/hudson` | Self-identified scanner |
-| 2026-12-31T17:40:41 | 172.104.11.0/24 | `GET` | `/` | Home page visit |
-| 2026-12-31T17:37:51 | 45.238.26.0/24 | `GET` | `/boaform/adminformLogout//boaform/admin/login.asp` | CMS or admin probe |
 
 ## Attack categories
 
@@ -40,10 +40,10 @@ Networks that requested `/.env`: 3. Networks that sent the bait password: 0 (non
 |---|---|
 | Secret hunting (T1552.001) | 208 |
 | Other scan (T1595) | 153 |
-| Home page visit (T1595) | 105 |
+| Home page visit (T1595) | 110 |
 | CMS or admin probe (T1595.003) | 56 |
 | Self-identified scanner (T1595) | 55 |
-| Product fingerprinting (T1595.002) | 39 |
+| Product fingerprinting (T1595.002) | 40 |
 | TLS on the HTTP port (T1595) | 31 |
 | Other protocol probe (T1595) | 30 |
 | MCP server probe (T1595.003) | 12 |
@@ -56,8 +56,8 @@ Networks that requested `/.env`: 3. Networks that sent the bait password: 0 (non
 
 | Path | Requests |
 |---|---|
-| `/` | 128 |
-| `/favicon.ico` | 19 |
+| `/` | 131 |
+| `/favicon.ico` | 20 |
 | `/boaform/adminformLogout//boaform/admin/login.asp` | 18 |
 | `/api/v1/version` | 8 |
 | `/.env` | 7 |
@@ -67,27 +67,27 @@ Networks that requested `/.env`: 3. Networks that sent the bait password: 0 (non
 | `/mcp/` | 3 |
 | `/mcp` | 3 |
 | `/sse` | 3 |
+| `/robots.txt` | 3 |
+| `/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest` | 3 |
 | `/cgi-bin/luci/;stok=/locale?form=country` | 2 |
-| `/robots.txt` | 2 |
-| `/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest` | 2 |
 | `/graphql` | 2 |
 
 ## Top user agents
 
 | User agent | Requests |
 |---|---|
-| `Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko)` | 405 |
+| `Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko)` | 408 |
 | `-` | 89 |
 | `Mozilla/5.0` | 39 |
-| `Mozilla/5.0 (Macintosh; Intel Mac OS X 13_1) AppleWebKit/537.36 (KHTML, like Gec` | 29 |
+| `Mozilla/5.0 (Macintosh; Intel Mac OS X 13_1) AppleWebKit/537.36 (KHTML, like Gec` | 30 |
 | `Mozilla/5.0 zgrab/0.x` | 23 |
 | `Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)` | 22 |
 | `Go-http-client/1.1` | 10 |
 | `Mozilla/5.0 (compatible; AssetCollector/0.1)` | 10 |
 | `Mozilla/5.0 (compatible; GenomeCrawlerd/1.0; +https://www.nokia.com/genomecrawle` | 8 |
+| `Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126` | 6 |
 | `Hello from Palo Alto Networks, find out more about our scans in https://docs-cor` | 5 |
 | `Mozilla/5.0 (compatible; Odin; https://docs.getodin.com/)` | 5 |
-| `Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126` | 4 |
 | `Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/15` | 4 |
 | `Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:71.0) Gecko/20100101 Firefox/71.0` | 4 |
 | `visionheight.com/scan Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Chrome/126` | 3 |
@@ -116,6 +116,6 @@ Networks that requested `/.env`: 3. Networks that sent the bait password: 0 (non
 
 | Day | Requests |
 |---|---|
-| 2026-12-31 | 628 |
+| 2026-12-31 | 634 |
 | 2026-12-30 | 72 |
 
