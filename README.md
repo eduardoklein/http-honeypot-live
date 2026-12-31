@@ -3,7 +3,7 @@ Source addresses are cut to their network. Request bodies and headers are not li
 
 # Honeypot report
 
-Requests: 124. Unreadable lines: 0.
+Requests: 130. Unreadable lines: 0.
 
 ## Bait chain
 
@@ -13,6 +13,12 @@ Networks that requested `/.env`: 1. Networks that sent the bait password: 0 (non
 
 | Time (UTC) | Network | Method | Path | Category |
 |---|---|---|---|---|
+| 2026-12-31T06:47:11 | 104.28.215.0/24 | `GET` | `/` | Other scan |
+| 2026-12-31T06:38:46 | 172.235.41.0/24 | `GET` | `/` | Other scan |
+| 2026-12-31T06:36:21 | 45.33.14.0/24 | `GET` | `/` | Other scan |
+| 2026-12-31T06:26:44 | 66.228.43.0/24 | `GET` | `/favicon.ico` | Other scan |
+| 2026-12-31T06:26:44 | 66.228.43.0/24 | `GET` | `/` | Other scan |
+| 2026-12-31T06:26:44 | 66.228.43.0/24 | `` | `??????????????-?????v?????1}?O????i<?H????? ???jMG3??????????S????\??????_???>??` | Non-HTTP probe |
 | 2026-12-31T05:41:21 | 204.76.203.0/24 | `CONNECT` | `icanhazip.com:443` | Other scan |
 | 2026-12-31T05:41:21 | 204.76.203.0/24 | `CONNECT` | `api.ipinfo.io:443` | Other scan |
 | 2026-12-31T05:40:20 | 216.180.246.0/24 | `GET` | `/+CSCOE+/logon.html` | Other scan |
@@ -27,19 +33,13 @@ Networks that requested `/.env`: 1. Networks that sent the bait password: 0 (non
 | 2026-12-31T05:37:37 | 45.33.109.0/24 | `` | `stats` | Non-HTTP probe |
 | 2026-12-31T05:37:27 | 216.180.246.0/24 | `GET` | `/` | Other scan |
 | 2026-12-31T05:36:20 | 216.180.246.0/24 | `GET` | `/` | Other scan |
-| 2026-12-31T05:21:15 | 195.184.76.0/24 | `GET` | `/favicon.ico` | Other scan |
-| 2026-12-31T05:18:31 | 91.230.168.0/24 | `GET` | `/` | Other scan |
-| 2026-12-31T05:18:28 | 91.230.168.0/24 | `` | `????a???]???L*?0q?o?$????<r??@????L323?#??/ ???????O???s3_?)?C??????f<o?????????` | Non-HTTP probe |
-| 2026-12-31T05:10:32 | 200.46.104.0/24 | `POST` | `/cgi-bin/luci/;stok=/locale?form=country` | Command injection |
-| 2026-12-31T04:59:13 | 149.245.193.0/24 | `GET` | `/` | Other scan |
-| 2026-12-31T04:45:01 | 172.239.71.0/24 | `GET` | `/` | Other scan |
 
 ## Attack categories
 
 | Category (ATT&CK) | Requests |
 |---|---|
-| Other scan (T1595) | 82 |
-| Non-HTTP probe (T1595) | 18 |
+| Other scan (T1595) | 87 |
+| Non-HTTP probe (T1595) | 19 |
 | CMS or admin probe (T1595.003) | 13 |
 | MCP server probe (T1595.003) | 8 |
 | Command injection (T1190) | 2 |
@@ -49,9 +49,9 @@ Networks that requested `/.env`: 1. Networks that sent the bait password: 0 (non
 
 | Path | Requests |
 |---|---|
-| `/` | 54 |
+| `/` | 58 |
 | `/boaform/adminformLogout//boaform/admin/login.asp` | 11 |
-| `/favicon.ico` | 8 |
+| `/favicon.ico` | 9 |
 | `/api/v1/version` | 4 |
 | `/cgi-bin/luci/;stok=/locale?form=country` | 2 |
 | `/api/mcp` | 2 |
@@ -69,12 +69,12 @@ Networks that requested `/.env`: 1. Networks that sent the bait password: 0 (non
 
 | User agent | Requests |
 |---|---|
-| `-` | 24 |
+| `-` | 25 |
 | `Mozilla/5.0` | 19 |
 | `Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)` | 15 |
-| `Mozilla/5.0 (Macintosh; Intel Mac OS X 13_1) AppleWebKit/537.36 (KHTML, like Gec` | 13 |
-| `Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko)` | 11 |
-| `Mozilla/5.0 zgrab/0.x` | 9 |
+| `Mozilla/5.0 (Macintosh; Intel Mac OS X 13_1) AppleWebKit/537.36 (KHTML, like Gec` | 14 |
+| `Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko)` | 13 |
+| `Mozilla/5.0 zgrab/0.x` | 10 |
 | `Mozilla/5.0 (compatible; GenomeCrawlerd/1.0; +https://www.nokia.com/genomecrawle` | 8 |
 | `Hello from Palo Alto Networks, find out more about our scans in https://docs-cor` | 3 |
 | `visionheight.com/scan Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Chrome/126` | 3 |
@@ -101,14 +101,14 @@ Networks that requested `/.env`: 1. Networks that sent the bait password: 0 (non
 | 172.104.11.0/24 | 3 |
 | 209.38.81.0/24 | 3 |
 | 89.117.49.0/24 | 3 |
+| 66.228.43.0/24 | 3 |
 | 181.225.102.0/24 | 2 |
 | 198.235.24.0/24 | 2 |
-| 2.26.172.0/24 | 2 |
 
 ## Requests per day
 
 | Day | Requests |
 |---|---|
 | 2026-12-30 | 72 |
-| 2026-12-31 | 52 |
+| 2026-12-31 | 58 |
 
