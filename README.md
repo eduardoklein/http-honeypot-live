@@ -3,7 +3,7 @@ Source addresses are cut to their network. Request bodies and headers are not li
 
 # Honeypot report
 
-Requests: 215. Unreadable lines: 0.
+Requests: 224. Unreadable lines: 0.
 
 ## Bait chain
 
@@ -13,6 +13,15 @@ Networks that requested `/.env`: 1. Networks that sent the bait password: 0 (non
 
 | Time (UTC) | Network | Method | Path | Category |
 |---|---|---|---|---|
+| 2026-12-31T10:48:07 | 147.182.243.0/24 | `GET` | `/favicon.ico` | Other scan |
+| 2026-12-31T10:48:06 | 147.182.243.0/24 | `GET` | `/` | Other scan |
+| 2026-12-31T10:35:29 | 172.236.228.0/24 | `GET` | `/` | Other scan |
+| 2026-12-31T10:34:41 | 45.79.207.0/24 | `` | `???&!??????Cookie: mstshash=` | Non-HTTP probe |
+| 2026-12-31T10:33:33 | 45.79.207.0/24 | `GET` | `/` | Other scan |
+| 2026-12-31T10:26:04 | 151.243.11.0/24 | `` | `????u???q????????????` | Non-HTTP probe |
+| 2026-12-31T10:26:04 | 151.243.11.0/24 | `GET` | `/` | Other scan |
+| 2026-12-31T10:11:01 | 217.182.171.0/24 | `GET` | `/nms_probe_918494.aspx` | Other scan |
+| 2026-12-31T10:11:00 | 217.182.171.0/24 | `POST` | `/` | Other scan |
 | 2026-12-31T09:59:09 | 46.151.178.0/24 | `GET` | `/ews/exchange.asmx` | Other scan |
 | 2026-12-31T09:59:09 | 46.151.178.0/24 | `GET` | `/autodiscover/autodiscover.xml` | Other scan |
 | 2026-12-31T09:59:09 | 46.151.178.0/24 | `GET` | `/` | Other scan |
@@ -24,22 +33,13 @@ Networks that requested `/.env`: 1. Networks that sent the bait password: 0 (non
 | 2026-12-31T09:35:22 | 45.33.80.0/24 | `GET` | `/` | Other scan |
 | 2026-12-31T09:34:06 | 45.33.14.0/24 | `` | `????u???q??o?` | Non-HTTP probe |
 | 2026-12-31T09:33:29 | 45.33.14.0/24 | `GET` | `/` | Other scan |
-| 2026-12-31T09:14:01 | 167.94.146.0/24 | `GET` | `/info.php` | Other scan |
-| 2026-12-31T09:14:00 | 167.94.146.0/24 | `` | `???????????Rk3[?Q???I,?@??0????B???????sr?? ????????d??????rA??t??B????!??!??&??` | Non-HTTP probe |
-| 2026-12-31T09:13:57 | 167.94.146.0/24 | `GET` | `/favicon.ico` | Other scan |
-| 2026-12-31T09:13:57 | 167.94.146.0/24 | `` | `PRI * HTTP/2.0` | Non-HTTP probe |
-| 2026-12-31T09:13:57 | 167.94.146.0/24 | `GET` | `/` | Other scan |
-| 2026-12-31T09:13:56 | 167.94.146.0/24 | `` | `???????????????&z???Zuh6??"??]??????H@????? ?d???$???????` | Non-HTTP probe |
-| 2026-12-31T09:02:05 | 45.194.92.0/24 | `GET` | `/` | Other scan |
-| 2026-12-31T08:53:40 | 172.104.11.0/24 | `GET` | `/` | Other scan |
-| 2026-12-31T08:38:37 | 45.79.207.0/24 | `GET` | `/` | Other scan |
 
 ## Attack categories
 
 | Category (ATT&CK) | Requests |
 |---|---|
-| Other scan (T1595) | 126 |
-| Non-HTTP probe (T1595) | 57 |
+| Other scan (T1595) | 133 |
+| Non-HTTP probe (T1595) | 59 |
 | CMS or admin probe (T1595.003) | 17 |
 | MCP server probe (T1595.003) | 12 |
 | Command injection (T1190) | 2 |
@@ -49,8 +49,8 @@ Networks that requested `/.env`: 1. Networks that sent the bait password: 0 (non
 
 | Path | Requests |
 |---|---|
-| `/` | 80 |
-| `/favicon.ico` | 14 |
+| `/` | 85 |
+| `/favicon.ico` | 15 |
 | `/boaform/adminformLogout//boaform/admin/login.asp` | 13 |
 | `/api/v1/version` | 4 |
 | `/api/mcp` | 3 |
@@ -62,19 +62,19 @@ Networks that requested `/.env`: 1. Networks that sent the bait password: 0 (non
 | `/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest` | 2 |
 | `/graphql` | 2 |
 | `/@vite/client` | 2 |
+| `???&!??????Cookie: mstshash=` | 2 |
 | `????` | 2 |
-| `PRI * HTTP/2.0` | 2 |
 
 ## Top user agents
 
 | User agent | Requests |
 |---|---|
-| `-` | 67 |
+| `-` | 71 |
 | `Mozilla/5.0` | 22 |
 | `Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)` | 22 |
-| `Mozilla/5.0 (Macintosh; Intel Mac OS X 13_1) AppleWebKit/537.36 (KHTML, like Gec` | 17 |
-| `Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko)` | 15 |
-| `Mozilla/5.0 zgrab/0.x` | 14 |
+| `Mozilla/5.0 (Macintosh; Intel Mac OS X 13_1) AppleWebKit/537.36 (KHTML, like Gec` | 18 |
+| `Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko)` | 17 |
+| `Mozilla/5.0 zgrab/0.x` | 15 |
 | `Go-http-client/1.1` | 9 |
 | `Mozilla/5.0 (compatible; GenomeCrawlerd/1.0; +https://www.nokia.com/genomecrawle` | 8 |
 | `Mozilla/5.0 (compatible; Odin; https://docs.getodin.com/)` | 5 |
@@ -95,10 +95,10 @@ Networks that requested `/.env`: 1. Networks that sent the bait password: 0 (non
 | 2.57.17.0/24 | 7 |
 | 103.170.40.0/24 | 7 |
 | 193.176.31.0/24 | 7 |
+| 172.236.228.0/24 | 6 |
 | 3.129.187.0/24 | 6 |
 | 65.49.1.0/24 | 6 |
 | 167.94.146.0/24 | 6 |
-| 172.236.228.0/24 | 5 |
 | 2.26.172.0/24 | 4 |
 | 45.194.92.0/24 | 4 |
 | 172.104.11.0/24 | 4 |
@@ -109,6 +109,6 @@ Networks that requested `/.env`: 1. Networks that sent the bait password: 0 (non
 
 | Day | Requests |
 |---|---|
-| 2026-12-31 | 143 |
+| 2026-12-31 | 152 |
 | 2026-12-30 | 72 |
 
