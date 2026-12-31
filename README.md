@@ -3,7 +3,7 @@ Source addresses are cut to their network. Request bodies and headers are not li
 
 # Honeypot report
 
-Requests: 236. Unreadable lines: 0.
+Requests: 249. Unreadable lines: 0.
 
 ## Bait chain
 
@@ -13,46 +13,53 @@ Networks that requested `/.env`: 1. Networks that sent the bait password: 0 (non
 
 | Time (UTC) | Network | Method | Path | Category |
 |---|---|---|---|---|
+| 2026-12-31T13:47:56 | 172.236.228.0/24 | `` | `????` | TLS on the HTTP port |
+| 2026-12-31T13:47:54 | 172.236.228.0/24 | `` | `????` | TLS on the HTTP port |
+| 2026-12-31T13:38:19 | 172.239.64.0/24 | `GET` | `/` | Home page visit |
+| 2026-12-31T13:37:44 | 69.164.217.0/24 | `GET` | `/` | Self-identified scanner |
+| 2026-12-31T13:25:38 | 106.75.65.0/24 | `GET` | `/favicon.ico` | Home page visit |
+| 2026-12-31T13:25:37 | 106.75.65.0/24 | `GET` | `/` | Home page visit |
+| 2026-12-31T13:25:37 | 106.75.65.0/24 | `GET` | `/` | Home page visit |
+| 2026-12-31T13:25:35 | 106.75.65.0/24 | `GET` | `/v1` | Other scan |
+| 2026-12-31T13:25:33 | 106.75.65.0/24 | `GET` | `/` | Home page visit |
+| 2026-12-31T13:25:32 | 106.75.65.0/24 | `GET` | `/` | Home page visit |
+| 2026-12-31T13:25:32 | 106.75.65.0/24 | `GET` | `/version` | Other scan |
+| 2026-12-31T13:25:31 | 106.75.65.0/24 | `GET` | `/` | Home page visit |
+| 2026-12-31T13:08:27 | 45.168.113.0/24 | `GET` | `/boaform/adminformLogout//boaform/admin/login.asp` | CMS or admin probe |
 | 2026-12-31T13:01:18 | 64.227.36.0/24 | `GET` | `/.git/config` | Secret hunting |
-| 2026-12-31T12:35:37 | 172.236.228.0/24 | `GET` | `/` | Other scan |
-| 2026-12-31T12:34:33 | 72.14.178.0/24 | `GET` | `/` | Other scan |
-| 2026-12-31T12:14:54 | 77.239.112.0/24 | `GET` | `/` | Other scan |
-| 2026-12-31T11:50:09 | 139.59.58.0/24 | `GET` | `/aab8` | Other scan |
-| 2026-12-31T11:50:08 | 139.59.58.0/24 | `GET` | `/aaa9` | Other scan |
-| 2026-12-31T11:49:42 | 185.247.137.0/24 | `GET` | `/` | Other scan |
-| 2026-12-31T11:34:34 | 3.74.234.0/24 | `POST` | `/client/login` | Other scan |
-| 2026-12-31T11:34:17 | 66.228.53.0/24 | `GET` | `/` | Other scan |
-| 2026-12-31T11:17:57 | 43.163.26.0/24 | `GET` | `/api/v1/version` | Other scan |
-| 2026-12-31T11:17:56 | 43.163.26.0/24 | `GET` | `/@vite/client` | Other scan |
-| 2026-12-31T11:11:03 | 35.189.223.0/24 | `GET` | `/` | Other scan |
-| 2026-12-31T10:48:07 | 147.182.243.0/24 | `GET` | `/favicon.ico` | Other scan |
-| 2026-12-31T10:48:06 | 147.182.243.0/24 | `GET` | `/` | Other scan |
-| 2026-12-31T10:35:29 | 172.236.228.0/24 | `GET` | `/` | Other scan |
-| 2026-12-31T10:34:41 | 45.79.207.0/24 | `` | `???&!??????Cookie: mstshash=` | Non-HTTP probe |
-| 2026-12-31T10:33:33 | 45.79.207.0/24 | `GET` | `/` | Other scan |
-| 2026-12-31T10:26:04 | 151.243.11.0/24 | `` | `????u???q????????????` | Non-HTTP probe |
-| 2026-12-31T10:26:04 | 151.243.11.0/24 | `GET` | `/` | Other scan |
-| 2026-12-31T10:11:01 | 217.182.171.0/24 | `GET` | `/nms_probe_918494.aspx` | Other scan |
+| 2026-12-31T12:35:37 | 172.236.228.0/24 | `GET` | `/` | Home page visit |
+| 2026-12-31T12:34:33 | 72.14.178.0/24 | `GET` | `/` | Self-identified scanner |
+| 2026-12-31T12:14:54 | 77.239.112.0/24 | `GET` | `/` | Home page visit |
+| 2026-12-31T11:50:09 | 139.59.58.0/24 | `GET` | `/aab8` | Self-identified scanner |
+| 2026-12-31T11:50:08 | 139.59.58.0/24 | `GET` | `/aaa9` | Self-identified scanner |
+| 2026-12-31T11:49:42 | 185.247.137.0/24 | `GET` | `/` | Home page visit |
 
 ## Attack categories
 
 | Category (ATT&CK) | Requests |
 |---|---|
-| Other scan (T1595) | 144 |
-| Non-HTTP probe (T1595) | 59 |
-| CMS or admin probe (T1595.003) | 17 |
+| Home page visit (T1595) | 73 |
+| Self-identified scanner (T1595) | 50 |
+| Other protocol probe (T1595) | 28 |
+| TLS on the HTTP port (T1595) | 27 |
+| Product fingerprinting (T1595.002) | 21 |
+| CMS or admin probe (T1595.003) | 18 |
 | MCP server probe (T1595.003) | 12 |
+| Other scan (T1595) | 8 |
+| RDP probe (T1595) | 6 |
 | Command injection (T1190) | 2 |
 | Secret hunting (T1552.001) | 2 |
+| Open proxy check (T1090) | 2 |
 
 ## Top paths
 
 | Path | Requests |
 |---|---|
-| `/` | 91 |
-| `/favicon.ico` | 15 |
-| `/boaform/adminformLogout//boaform/admin/login.asp` | 13 |
+| `/` | 98 |
+| `/favicon.ico` | 16 |
+| `/boaform/adminformLogout//boaform/admin/login.asp` | 14 |
 | `/api/v1/version` | 5 |
+| `????` | 4 |
 | `/api/mcp` | 3 |
 | `/mcp/` | 3 |
 | `/mcp` | 3 |
@@ -63,17 +70,16 @@ Networks that requested `/.env`: 1. Networks that sent the bait password: 0 (non
 | `/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest` | 2 |
 | `/graphql` | 2 |
 | `???&!??????Cookie: mstshash=` | 2 |
-| `????` | 2 |
 
 ## Top user agents
 
 | User agent | Requests |
 |---|---|
-| `-` | 71 |
-| `Mozilla/5.0` | 25 |
+| `-` | 79 |
+| `Mozilla/5.0` | 26 |
 | `Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)` | 22 |
-| `Mozilla/5.0 (Macintosh; Intel Mac OS X 13_1) AppleWebKit/537.36 (KHTML, like Gec` | 20 |
-| `Mozilla/5.0 zgrab/0.x` | 18 |
+| `Mozilla/5.0 (Macintosh; Intel Mac OS X 13_1) AppleWebKit/537.36 (KHTML, like Gec` | 21 |
+| `Mozilla/5.0 zgrab/0.x` | 19 |
 | `Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko)` | 17 |
 | `Go-http-client/1.1` | 9 |
 | `Mozilla/5.0 (compatible; GenomeCrawlerd/1.0; +https://www.nokia.com/genomecrawle` | 8 |
@@ -90,8 +96,9 @@ Networks that requested `/.env`: 1. Networks that sent the bait password: 0 (non
 | Network | Requests |
 |---|---|
 | 134.122.66.0/24 | 36 |
+| 172.236.228.0/24 | 9 |
 | 216.180.246.0/24 | 9 |
-| 172.236.228.0/24 | 7 |
+| 106.75.65.0/24 | 8 |
 | 64.205.72.0/24 | 7 |
 | 2.57.17.0/24 | 7 |
 | 103.170.40.0/24 | 7 |
@@ -103,12 +110,11 @@ Networks that requested `/.env`: 1. Networks that sent the bait password: 0 (non
 | 45.194.92.0/24 | 4 |
 | 172.104.11.0/24 | 4 |
 | 45.33.14.0/24 | 4 |
-| 120.48.101.0/24 | 3 |
 
 ## Requests per day
 
 | Day | Requests |
 |---|---|
-| 2026-12-31 | 164 |
+| 2026-12-31 | 177 |
 | 2026-12-30 | 72 |
 
