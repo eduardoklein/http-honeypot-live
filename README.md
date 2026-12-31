@@ -3,7 +3,7 @@ Source addresses are cut to their network. Request bodies and headers are not li
 
 # Honeypot report
 
-Requests: 98. Unreadable lines: 0.
+Requests: 101. Unreadable lines: 0.
 
 ## Bait chain
 
@@ -13,6 +13,9 @@ Networks that requested `/.env`: 0. Networks that sent the bait password: 0 (non
 
 | Time (UTC) | Network | Method | Path | Category |
 |---|---|---|---|---|
+| 2026-12-31T03:42:56 | 35.210.141.0/24 | `GET` | `/` | Other scan |
+| 2026-12-31T03:42:56 | 45.33.80.0/24 | `GET` | `/` | Other scan |
+| 2026-12-31T03:42:02 | 69.164.217.0/24 | `GET` | `/` | Other scan |
 | 2026-12-31T03:00:49 | 147.185.132.0/24 | `GET` | `/` | Other scan |
 | 2026-12-31T02:55:43 | 172.236.228.0/24 | `GET` | `/` | Other scan |
 | 2026-12-31T02:49:19 | 65.49.1.0/24 | `` | `PRI * HTTP/2.0` | Non-HTTP probe |
@@ -30,15 +33,12 @@ Networks that requested `/.env`: 0. Networks that sent the bait password: 0 (non
 | 2026-12-31T01:57:17 | 45.194.92.0/24 | `GET` | `/` | Other scan |
 | 2026-12-31T01:43:04 | 172.236.228.0/24 | `GET` | `/` | Other scan |
 | 2026-12-31T01:38:07 | 98.89.33.0/24 | `GET` | `/` | Other scan |
-| 2026-12-31T01:34:26 | 67.242.72.0/24 | `GET` | `/boaform/adminformLogout//boaform/admin/login.asp` | CMS or admin probe |
-| 2026-12-31T01:26:43 | 186.14.206.0/24 | `GET` | `/boaform/adminformLogout//boaform/admin/login.asp` | CMS or admin probe |
-| 2026-12-31T01:18:48 | 65.49.1.0/24 | `` | `????{???w??9????Lg??1.qiC???V?????g?U????P?????/?+???????????` | Non-HTTP probe |
 
 ## Attack categories
 
 | Category (ATT&CK) | Requests |
 |---|---|
-| Other scan (T1595) | 62 |
+| Other scan (T1595) | 65 |
 | Non-HTTP probe (T1595) | 15 |
 | CMS or admin probe (T1595.003) | 12 |
 | MCP server probe (T1595.003) | 8 |
@@ -48,7 +48,7 @@ Networks that requested `/.env`: 0. Networks that sent the bait password: 0 (non
 
 | Path | Requests |
 |---|---|
-| `/` | 42 |
+| `/` | 45 |
 | `/boaform/adminformLogout//boaform/admin/login.asp` | 11 |
 | `/favicon.ico` | 7 |
 | `/api/v1/version` | 4 |
@@ -71,9 +71,9 @@ Networks that requested `/.env`: 0. Networks that sent the bait password: 0 (non
 | `Mozilla/5.0` | 18 |
 | `-` | 18 |
 | `Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)` | 15 |
-| `Mozilla/5.0 (Macintosh; Intel Mac OS X 13_1) AppleWebKit/537.36 (KHTML, like Gec` | 10 |
-| `Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko)` | 10 |
-| `Mozilla/5.0 zgrab/0.x` | 6 |
+| `Mozilla/5.0 (Macintosh; Intel Mac OS X 13_1) AppleWebKit/537.36 (KHTML, like Gec` | 11 |
+| `Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko)` | 11 |
+| `Mozilla/5.0 zgrab/0.x` | 7 |
 | `Hello from Palo Alto Networks, find out more about our scans in https://docs-cor` | 3 |
 | `visionheight.com/scan Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Chrome/126` | 3 |
 | `Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126` | 2 |
@@ -109,5 +109,5 @@ Networks that requested `/.env`: 0. Networks that sent the bait password: 0 (non
 | Day | Requests |
 |---|---|
 | 2026-12-30 | 72 |
-| 2026-12-31 | 26 |
+| 2026-12-31 | 29 |
 
