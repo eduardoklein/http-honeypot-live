@@ -3,7 +3,7 @@ Source addresses are cut to their network. Request bodies and headers are not li
 
 # Honeypot report
 
-Requests: 695. Unreadable lines: 0.
+Requests: 700. Unreadable lines: 0.
 
 ## Bait chain
 
@@ -13,6 +13,11 @@ Networks that requested `/.env`: 3. Networks that sent the bait password: 0 (non
 
 | Time (UTC) | Network | Method | Path | Category |
 |---|---|---|---|---|
+| 2026-12-31T21:46:42 | 172.236.228.0/24 | `` | `????` | TLS on the HTTP port |
+| 2026-12-31T21:46:41 | 172.236.228.0/24 | `` | `????` | TLS on the HTTP port |
+| 2026-12-31T21:35:28 | 172.235.41.0/24 | `GET` | `/` | Home page visit |
+| 2026-12-31T21:34:38 | 45.33.12.0/24 | `GET` | `/` | Self-identified scanner |
+| 2026-12-31T21:05:10 | 43.106.81.0/24 | `GET` | `/` | Home page visit |
 | 2026-12-31T20:54:14 | 77.239.112.0/24 | `GET` | `/` | Home page visit |
 | 2026-12-31T20:42:41 | 45.79.149.0/24 | `GET` | `/` | Home page visit |
 | 2026-12-31T20:35:38 | 146.190.255.0/24 | `GET` | `/favicon.ico` | Home page visit |
@@ -28,11 +33,6 @@ Networks that requested `/.env`: 3. Networks that sent the bait password: 0 (non
 | 2026-12-31T17:51:32 | 20.14.94.0/24 | `GET` | `/hudson` | Self-identified scanner |
 | 2026-12-31T17:40:41 | 172.104.11.0/24 | `GET` | `/` | Home page visit |
 | 2026-12-31T17:37:51 | 45.238.26.0/24 | `GET` | `/boaform/adminformLogout//boaform/admin/login.asp` | CMS or admin probe |
-| 2026-12-31T17:37:10 | 151.245.151.0/24 | `GET` | `/favicon.ico` | Home page visit |
-| 2026-12-31T17:37:10 | 151.245.151.0/24 | `GET` | `/` | Home page visit |
-| 2026-12-31T17:19:59 | 72.60.57.0/24 | `GET` | `/api/v1/version` | Product fingerprinting |
-| 2026-12-31T17:19:59 | 72.60.57.0/24 | `GET` | `/@vite/client` | Product fingerprinting |
-| 2026-12-31T17:06:30 | 172.236.127.0/24 | `GET` | `/` | Home page visit |
 
 ## Attack categories
 
@@ -40,12 +40,12 @@ Networks that requested `/.env`: 3. Networks that sent the bait password: 0 (non
 |---|---|
 | Secret hunting (T1552.001) | 208 |
 | Other scan (T1595) | 153 |
-| Home page visit (T1595) | 103 |
+| Home page visit (T1595) | 105 |
 | CMS or admin probe (T1595.003) | 56 |
-| Self-identified scanner (T1595) | 54 |
+| Self-identified scanner (T1595) | 55 |
 | Product fingerprinting (T1595.002) | 39 |
+| TLS on the HTTP port (T1595) | 31 |
 | Other protocol probe (T1595) | 30 |
-| TLS on the HTTP port (T1595) | 29 |
 | MCP server probe (T1595.003) | 12 |
 | RDP probe (T1595) | 6 |
 | Command injection (T1190) | 2 |
@@ -56,13 +56,13 @@ Networks that requested `/.env`: 3. Networks that sent the bait password: 0 (non
 
 | Path | Requests |
 |---|---|
-| `/` | 125 |
+| `/` | 128 |
 | `/favicon.ico` | 19 |
 | `/boaform/adminformLogout//boaform/admin/login.asp` | 18 |
 | `/api/v1/version` | 8 |
 | `/.env` | 7 |
 | `/@vite/client` | 6 |
-| `????` | 4 |
+| `????` | 6 |
 | `/api/mcp` | 3 |
 | `/mcp/` | 3 |
 | `/mcp` | 3 |
@@ -77,11 +77,11 @@ Networks that requested `/.env`: 3. Networks that sent the bait password: 0 (non
 | User agent | Requests |
 |---|---|
 | `Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko)` | 405 |
-| `-` | 87 |
+| `-` | 89 |
 | `Mozilla/5.0` | 39 |
-| `Mozilla/5.0 (Macintosh; Intel Mac OS X 13_1) AppleWebKit/537.36 (KHTML, like Gec` | 28 |
+| `Mozilla/5.0 (Macintosh; Intel Mac OS X 13_1) AppleWebKit/537.36 (KHTML, like Gec` | 29 |
+| `Mozilla/5.0 zgrab/0.x` | 23 |
 | `Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)` | 22 |
-| `Mozilla/5.0 zgrab/0.x` | 22 |
 | `Go-http-client/1.1` | 10 |
 | `Mozilla/5.0 (compatible; AssetCollector/0.1)` | 10 |
 | `Mozilla/5.0 (compatible; GenomeCrawlerd/1.0; +https://www.nokia.com/genomecrawle` | 8 |
@@ -98,8 +98,8 @@ Networks that requested `/.env`: 3. Networks that sent the bait password: 0 (non
 |---|---|
 | 130.12.182.0/24 | 382 |
 | 134.122.66.0/24 | 36 |
+| 172.236.228.0/24 | 11 |
 | 47.242.74.0/24 | 10 |
-| 172.236.228.0/24 | 9 |
 | 216.180.246.0/24 | 9 |
 | 149.245.192.0/24 | 9 |
 | 106.75.65.0/24 | 8 |
@@ -116,6 +116,6 @@ Networks that requested `/.env`: 3. Networks that sent the bait password: 0 (non
 
 | Day | Requests |
 |---|---|
-| 2026-12-31 | 623 |
+| 2026-12-31 | 628 |
 | 2026-12-30 | 72 |
 
