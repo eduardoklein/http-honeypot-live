@@ -20,10 +20,10 @@ Networks that requested `/.env`: 1. Networks that sent the bait password: 0 (non
 | 2026-12-31T13:25:38 | 106.75.65.0/24 | `GET` | `/favicon.ico` | Home page visit |
 | 2026-12-31T13:25:37 | 106.75.65.0/24 | `GET` | `/` | Home page visit |
 | 2026-12-31T13:25:37 | 106.75.65.0/24 | `GET` | `/` | Home page visit |
-| 2026-12-31T13:25:35 | 106.75.65.0/24 | `GET` | `/v1` | Other scan |
+| 2026-12-31T13:25:35 | 106.75.65.0/24 | `GET` | `/v1` | Product fingerprinting |
 | 2026-12-31T13:25:33 | 106.75.65.0/24 | `GET` | `/` | Home page visit |
 | 2026-12-31T13:25:32 | 106.75.65.0/24 | `GET` | `/` | Home page visit |
-| 2026-12-31T13:25:32 | 106.75.65.0/24 | `GET` | `/version` | Other scan |
+| 2026-12-31T13:25:32 | 106.75.65.0/24 | `GET` | `/version` | Product fingerprinting |
 | 2026-12-31T13:25:31 | 106.75.65.0/24 | `GET` | `/` | Home page visit |
 | 2026-12-31T13:08:27 | 45.168.113.0/24 | `GET` | `/boaform/adminformLogout//boaform/admin/login.asp` | CMS or admin probe |
 | 2026-12-31T13:01:18 | 64.227.36.0/24 | `GET` | `/.git/config` | Secret hunting |
@@ -38,18 +38,18 @@ Networks that requested `/.env`: 1. Networks that sent the bait password: 0 (non
 
 | Category (ATT&CK) | Requests |
 |---|---|
-| Home page visit (T1595) | 73 |
+| Home page visit (T1595) | 74 |
 | Self-identified scanner (T1595) | 50 |
 | Other protocol probe (T1595) | 28 |
 | TLS on the HTTP port (T1595) | 27 |
-| Product fingerprinting (T1595.002) | 21 |
+| Product fingerprinting (T1595.002) | 27 |
 | CMS or admin probe (T1595.003) | 18 |
 | MCP server probe (T1595.003) | 12 |
-| Other scan (T1595) | 8 |
 | RDP probe (T1595) | 6 |
 | Command injection (T1190) | 2 |
 | Secret hunting (T1552.001) | 2 |
 | Open proxy check (T1090) | 2 |
+| Other scan (T1595) | 1 |
 
 ## Top paths
 
