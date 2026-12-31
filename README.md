@@ -3,7 +3,7 @@ Source addresses are cut to their network. Request bodies and headers are not li
 
 # Honeypot report
 
-Requests: 85. Unreadable lines: 0.
+Requests: 98. Unreadable lines: 0.
 
 ## Bait chain
 
@@ -13,6 +13,19 @@ Networks that requested `/.env`: 0. Networks that sent the bait password: 0 (non
 
 | Time (UTC) | Network | Method | Path | Category |
 |---|---|---|---|---|
+| 2026-12-31T03:00:49 | 147.185.132.0/24 | `GET` | `/` | Other scan |
+| 2026-12-31T02:55:43 | 172.236.228.0/24 | `GET` | `/` | Other scan |
+| 2026-12-31T02:49:19 | 65.49.1.0/24 | `` | `PRI * HTTP/2.0` | Non-HTTP probe |
+| 2026-12-31T02:47:25 | 65.49.1.0/24 | `GET` | `/geoserver/web/` | Other scan |
+| 2026-12-31T02:46:28 | 65.49.1.0/24 | `GET` | `/favicon.ico` | Other scan |
+| 2026-12-31T02:44:42 | 65.49.1.0/24 | `GET` | `/webui/` | Other scan |
+| 2026-12-31T02:43:43 | 65.49.1.0/24 | `GET` | `/` | Other scan |
+| 2026-12-31T02:40:20 | 66.228.62.0/24 | `` | `????u???q??_?_??<??C?f??y?????9????_?E??\]?????/?+???????????` | Non-HTTP probe |
+| 2026-12-31T02:36:19 | 134.122.51.0/24 | `GET` | `/favicon.ico` | Other scan |
+| 2026-12-31T02:36:18 | 134.122.51.0/24 | `GET` | `/` | Other scan |
+| 2026-12-31T02:19:03 | 68.183.45.0/24 | `GET` | `/favicon.ico` | Other scan |
+| 2026-12-31T02:19:02 | 68.183.45.0/24 | `GET` | `/` | Other scan |
+| 2026-12-31T02:16:17 | 40.74.210.0/24 | `GET` | `/` | Other scan |
 | 2026-12-31T02:03:02 | 185.242.226.0/24 | `GET` | `/` | Other scan |
 | 2026-12-31T01:57:17 | 45.194.92.0/24 | `GET` | `/` | Other scan |
 | 2026-12-31T01:43:04 | 172.236.228.0/24 | `GET` | `/` | Other scan |
@@ -20,26 +33,13 @@ Networks that requested `/.env`: 0. Networks that sent the bait password: 0 (non
 | 2026-12-31T01:34:26 | 67.242.72.0/24 | `GET` | `/boaform/adminformLogout//boaform/admin/login.asp` | CMS or admin probe |
 | 2026-12-31T01:26:43 | 186.14.206.0/24 | `GET` | `/boaform/adminformLogout//boaform/admin/login.asp` | CMS or admin probe |
 | 2026-12-31T01:18:48 | 65.49.1.0/24 | `` | `????{???w??9????Lg??1.qiC???V?????g?U????P?????/?+???????????` | Non-HTTP probe |
-| 2026-12-31T00:38:42 | 45.79.181.0/24 | `GET` | `/` | Other scan |
-| 2026-12-31T00:34:32 | 45.56.79.0/24 | `GET` | `/` | Other scan |
-| 2026-12-31T00:23:48 | 80.94.95.0/24 | `` | `???/*??????Cookie: mstshash=Administr` | Non-HTTP probe |
-| 2026-12-31T00:15:16 | 89.117.49.0/24 | `GET` | `/api/v1/version` | Other scan |
-| 2026-12-31T00:15:16 | 89.117.49.0/24 | `GET` | `/api/v1/version` | Other scan |
-| 2026-12-31T00:15:15 | 89.117.49.0/24 | `GET` | `/@vite/client` | Other scan |
-| 2026-12-30T23:48:29 | 172.104.11.0/24 | `` | `????` | Non-HTTP probe |
-| 2026-12-30T23:48:28 | 172.104.11.0/24 | `` | `????` | Non-HTTP probe |
-| 2026-12-30T23:35:46 | 172.236.228.0/24 | `GET` | `/` | Other scan |
-| 2026-12-30T23:34:35 | 45.33.12.0/24 | `` | `???&!??????Cookie: mstshash=` | Non-HTTP probe |
-| 2026-12-30T23:33:30 | 45.33.12.0/24 | `GET` | `/` | Other scan |
-| 2026-12-30T23:29:37 | 223.123.34.0/24 | `GET` | `/boaform/admin/formLogin?username=ec8&psd=ec8` | CMS or admin probe |
-| 2026-12-30T23:14:03 | 103.170.40.0/24 | `GET` | `/boaform/adminformLogout//boaform/admin/login.asp` | CMS or admin probe |
 
 ## Attack categories
 
 | Category (ATT&CK) | Requests |
 |---|---|
-| Other scan (T1595) | 51 |
-| Non-HTTP probe (T1595) | 13 |
+| Other scan (T1595) | 62 |
+| Non-HTTP probe (T1595) | 15 |
 | CMS or admin probe (T1595.003) | 12 |
 | MCP server probe (T1595.003) | 8 |
 | Command injection (T1190) | 1 |
@@ -48,9 +48,9 @@ Networks that requested `/.env`: 0. Networks that sent the bait password: 0 (non
 
 | Path | Requests |
 |---|---|
-| `/` | 36 |
+| `/` | 42 |
 | `/boaform/adminformLogout//boaform/admin/login.asp` | 11 |
-| `/favicon.ico` | 4 |
+| `/favicon.ico` | 7 |
 | `/api/v1/version` | 4 |
 | `/api/mcp` | 2 |
 | `/mcp/` | 2 |
@@ -69,20 +69,20 @@ Networks that requested `/.env`: 0. Networks that sent the bait password: 0 (non
 | User agent | Requests |
 |---|---|
 | `Mozilla/5.0` | 18 |
-| `-` | 16 |
+| `-` | 18 |
 | `Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)` | 15 |
-| `Mozilla/5.0 (Macintosh; Intel Mac OS X 13_1) AppleWebKit/537.36 (KHTML, like Gec` | 9 |
-| `Mozilla/5.0 zgrab/0.x` | 5 |
-| `Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko)` | 5 |
+| `Mozilla/5.0 (Macintosh; Intel Mac OS X 13_1) AppleWebKit/537.36 (KHTML, like Gec` | 10 |
+| `Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko)` | 10 |
+| `Mozilla/5.0 zgrab/0.x` | 6 |
+| `Hello from Palo Alto Networks, find out more about our scans in https://docs-cor` | 3 |
 | `visionheight.com/scan Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Chrome/126` | 3 |
-| `Hello from Palo Alto Networks, find out more about our scans in https://docs-cor` | 2 |
 | `Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126` | 2 |
 | `Mozilla/5.0 (compatible; kx360/1.0)` | 2 |
 | `Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, lik` | 2 |
 | `Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/14` | 2 |
+| `Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/15` | 2 |
 | `Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chro` | 1 |
 | `Mozilla/5.0 (Linux; Android 7.0; Redmi Note 4) AppleWebKit/537.36 (KHTML, like G` | 1 |
-| `WeberBot/0.1 (+https://example.org/scan)` | 1 |
 
 ## Top source networks
 
@@ -92,7 +92,8 @@ Networks that requested `/.env`: 0. Networks that sent the bait password: 0 (non
 | 2.57.17.0/24 | 7 |
 | 103.170.40.0/24 | 7 |
 | 3.129.187.0/24 | 6 |
-| 172.236.228.0/24 | 3 |
+| 65.49.1.0/24 | 6 |
+| 172.236.228.0/24 | 4 |
 | 120.48.101.0/24 | 3 |
 | 172.104.11.0/24 | 3 |
 | 209.38.81.0/24 | 3 |
@@ -102,12 +103,11 @@ Networks that requested `/.env`: 0. Networks that sent the bait password: 0 (non
 | 2.26.172.0/24 | 2 |
 | 3.111.4.0/24 | 2 |
 | 205.210.31.0/24 | 2 |
-| 45.194.92.0/24 | 2 |
 
 ## Requests per day
 
 | Day | Requests |
 |---|---|
 | 2026-12-30 | 72 |
-| 2026-12-31 | 13 |
+| 2026-12-31 | 26 |
 
