@@ -3,7 +3,7 @@ Source addresses are cut to their network. Request bodies and headers are not li
 
 # Honeypot report
 
-Requests: 729. Unreadable lines: 0.
+Requests: 744. Unreadable lines: 0.
 
 ## Bait chain
 
@@ -13,26 +13,26 @@ Networks that requested `/.env`: 3. Networks that sent the bait password: 0 (non
 
 | Time (UTC) | Network | Method | Path | Category |
 |---|---|---|---|---|
+| 2027-01-01T02:00:10 | 144.126.230.0/24 | `GET` | `/favicon.ico` | Home page visit |
+| 2027-01-01T02:00:09 | 144.126.230.0/24 | `GET` | `/` | Home page visit |
+| 2027-01-01T01:55:32 | 66.228.53.0/24 | `GET` | `/` | Home page visit |
+| 2027-01-01T01:55:07 | 173.255.212.0/24 | `GET` | `/` | Self-identified scanner |
+| 2027-01-01T01:53:11 | 190.2.145.0/24 | `GET` | `/admin/assets/images/support.png` | CMS or admin probe |
+| 2027-01-01T01:53:10 | 190.2.145.0/24 | `GET` | `/` | Home page visit |
+| 2027-01-01T01:53:06 | 190.2.145.0/24 | `GET` | `/admin/config.php` | CMS or admin probe |
+| 2027-01-01T01:28:44 | 183.204.62.0/24 | `GET` | `/favicon.ico` | Home page visit |
+| 2027-01-01T01:28:43 | 183.204.62.0/24 | `GET` | `/` | Home page visit |
+| 2027-01-01T01:28:06 | 47.254.44.0/24 | `GET` | `/` | Home page visit |
+| 2027-01-01T01:28:06 | 47.254.44.0/24 | `GET` | `/` | Home page visit |
+| 2027-01-01T01:27:43 | 47.254.44.0/24 | `` | `???????????I?????i?Y???e-?Ud]???b8?g??9dZ8f g??i???????N???g?p??<Z??T???8'O;?&?+` | TLS on the HTTP port |
+| 2027-01-01T01:21:29 | 43.106.99.0/24 | `GET` | `/` | Home page visit |
+| 2027-01-01T01:16:40 | 92.101.121.0/24 | `GET` | `/boaform/adminformLogout//boaform/admin/login.asp` | CMS or admin probe |
+| 2027-01-01T01:04:59 | 103.138.75.0/24 | `GET` | `/` | Home page visit |
 | 2027-01-01T00:51:06 | 52.91.91.0/24 | `GET` | `/` | Home page visit |
 | 2027-01-01T00:36:28 | 172.104.11.0/24 | `GET` | `/` | Home page visit |
 | 2027-01-01T00:36:00 | 45.33.14.0/24 | `` | `????u???q???/,??a????????0=q2?F???rY???????????/?+???????????` | TLS on the HTTP port |
 | 2027-01-01T00:18:23 | 185.242.226.0/24 | `GET` | `/` | Home page visit |
 | 2027-01-01T00:14:04 | 181.208.138.0/24 | `GET` | `/boaform/adminformLogout//boaform/admin/login.asp` | CMS or admin probe |
-| 2026-12-31T23:57:43 | 205.210.31.0/24 | `GET` | `/` | Self-identified scanner |
-| 2026-12-31T23:49:29 | 92.101.121.0/24 | `GET` | `/boaform/adminformLogout//boaform/admin/login.asp` | CMS or admin probe |
-| 2026-12-31T23:49:10 | 2.26.172.0/24 | `GET` | `/` | Home page visit |
-| 2026-12-31T23:49:10 | 2.26.172.0/24 | `GET` | `/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest` | Product fingerprinting |
-| 2026-12-31T23:37:31 | 207.189.11.0/24 | `` | `??????????????x6y????e?????T?7?Ze?` | TLS on the HTTP port |
-| 2026-12-31T23:37:27 | 207.189.11.0/24 | `GET` | `/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest&c=Pin:2027&c=2027&c=&c=&c=&c` | Product fingerprinting |
-| 2026-12-31T23:36:19 | 172.239.64.0/24 | `GET` | `/` | Home page visit |
-| 2026-12-31T23:35:47 | 91.92.47.0/24 | `GET` | `/(X(A))/EddExS:%E2%80%9D,1)%E2%80%A8%23If%20P=0%E2%80%A8End%20Sub%E2%80%A8Shared` | Path traversal |
-| 2026-12-31T23:35:37 | 45.79.115.0/24 | `` | `????u???q???vR$B??N?JE?h????????M?\?b????8?????/?+???????????` | TLS on the HTTP port |
-| 2026-12-31T23:35:06 | 45.79.115.0/24 | `GET` | `/` | Self-identified scanner |
-| 2026-12-31T23:30:03 | 200.59.91.0/24 | `GET` | `/boaform/adminformLogout//boaform/admin/login.asp` | CMS or admin probe |
-| 2026-12-31T23:20:31 | 72.60.222.0/24 | `GET` | `/api/v1/version` | Product fingerprinting |
-| 2026-12-31T23:20:30 | 72.60.222.0/24 | `GET` | `/@vite/client` | Product fingerprinting |
-| 2026-12-31T23:15:43 | 31.14.254.0/24 | `GET` | `/` | Self-identified scanner |
-| 2026-12-31T23:14:29 | 200.59.91.0/24 | `GET` | `/boaform/adminformLogout//boaform/admin/login.asp` | CMS or admin probe |
 
 ## Attack categories
 
@@ -40,11 +40,11 @@ Networks that requested `/.env`: 3. Networks that sent the bait password: 0 (non
 |---|---|
 | Secret hunting (T1552.001) | 208 |
 | Other scan (T1595) | 153 |
-| Home page visit (T1595) | 115 |
-| CMS or admin probe (T1595.003) | 63 |
-| Self-identified scanner (T1595) | 58 |
+| Home page visit (T1595) | 125 |
+| CMS or admin probe (T1595.003) | 66 |
+| Self-identified scanner (T1595) | 59 |
 | Product fingerprinting (T1595.002) | 44 |
-| TLS on the HTTP port (T1595) | 34 |
+| TLS on the HTTP port (T1595) | 35 |
 | Other protocol probe (T1595) | 30 |
 | MCP server probe (T1595.003) | 12 |
 | RDP probe (T1595) | 6 |
@@ -56,9 +56,9 @@ Networks that requested `/.env`: 3. Networks that sent the bait password: 0 (non
 
 | Path | Requests |
 |---|---|
-| `/` | 139 |
-| `/boaform/adminformLogout//boaform/admin/login.asp` | 23 |
-| `/favicon.ico` | 20 |
+| `/` | 148 |
+| `/boaform/adminformLogout//boaform/admin/login.asp` | 24 |
+| `/favicon.ico` | 22 |
 | `/api/v1/version` | 9 |
 | `/@vite/client` | 7 |
 | `/.env` | 7 |
@@ -69,28 +69,28 @@ Networks that requested `/.env`: 3. Networks that sent the bait password: 0 (non
 | `/mcp` | 3 |
 | `/sse` | 3 |
 | `/robots.txt` | 3 |
+| `/admin/config.php` | 3 |
 | `/cgi-bin/luci/;stok=/locale?form=country` | 2 |
-| `/graphql` | 2 |
 
 ## Top user agents
 
 | User agent | Requests |
 |---|---|
 | `Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko)` | 410 |
-| `-` | 92 |
-| `Mozilla/5.0` | 47 |
-| `Mozilla/5.0 (Macintosh; Intel Mac OS X 13_1) AppleWebKit/537.36 (KHTML, like Gec` | 32 |
-| `Mozilla/5.0 zgrab/0.x` | 24 |
+| `-` | 93 |
+| `Mozilla/5.0` | 49 |
+| `Mozilla/5.0 (Macintosh; Intel Mac OS X 13_1) AppleWebKit/537.36 (KHTML, like Gec` | 33 |
+| `Mozilla/5.0 zgrab/0.x` | 25 |
 | `Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)` | 23 |
 | `Go-http-client/1.1` | 10 |
 | `Mozilla/5.0 (compatible; AssetCollector/0.1)` | 10 |
 | `Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126` | 8 |
 | `Mozilla/5.0 (compatible; GenomeCrawlerd/1.0; +https://www.nokia.com/genomecrawle` | 8 |
 | `Hello from Palo Alto Networks, find out more about our scans in https://docs-cor` | 6 |
+| `Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/15` | 6 |
 | `Mozilla/5.0 (compatible; Odin; https://docs.getodin.com/)` | 5 |
-| `Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/15` | 4 |
+| `xfa1` | 5 |
 | `Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:71.0) Gecko/20100101 Firefox/71.0` | 4 |
-| `visionheight.com/scan Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Chrome/126` | 3 |
 
 ## Top source networks
 
@@ -118,5 +118,5 @@ Networks that requested `/.env`: 3. Networks that sent the bait password: 0 (non
 |---|---|
 | 2026-12-31 | 652 |
 | 2026-12-30 | 72 |
-| 2027-01-01 | 5 |
+| 2027-01-01 | 20 |
 
