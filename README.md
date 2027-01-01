@@ -3,7 +3,7 @@ Source addresses are cut to their network. Request bodies and headers are not li
 
 # Honeypot report
 
-Requests: 758. Unreadable lines: 0.
+Requests: 766. Unreadable lines: 0.
 
 ## Bait chain
 
@@ -13,6 +13,14 @@ Networks that requested `/.env`: 3. Networks that sent the bait password: 0 (non
 
 | Time (UTC) | Network | Method | Path | Category |
 |---|---|---|---|---|
+| 2027-01-01T04:02:49 | 20.65.169.0/24 | `GET` | `/` | Self-identified scanner |
+| 2027-01-01T03:42:48 | 66.228.40.0/24 | `GET` | `/` | Home page visit |
+| 2027-01-01T03:30:57 | 201.79.158.0/24 | `GET` | `/favicon.ico` | Home page visit |
+| 2027-01-01T03:30:57 | 201.79.158.0/24 | `GET` | `/` | Home page visit |
+| 2027-01-01T03:20:36 | 124.174.63.0/24 | `GET` | `/api/v1/version` | Product fingerprinting |
+| 2027-01-01T03:20:35 | 124.174.63.0/24 | `GET` | `/@vite/client` | Product fingerprinting |
+| 2027-01-01T03:05:35 | 106.63.7.0/24 | `GET` | `/nms_probe_189542.aspx` | Other scan |
+| 2027-01-01T03:05:34 | 106.63.7.0/24 | `POST` | `/` | Home page visit |
 | 2027-01-01T02:55:33 | 35.210.238.0/24 | `GET` | `/` | Home page visit |
 | 2027-01-01T02:50:58 | 172.236.228.0/24 | `GET` | `/` | Home page visit |
 | 2027-01-01T02:40:50 | 45.79.207.0/24 | `` | `????u???q??/???q&,8?????????1????4b?7*???C?????/?+???????????` | TLS on the HTTP port |
@@ -25,25 +33,17 @@ Networks that requested `/.env`: 3. Networks that sent the bait password: 0 (non
 | 2027-01-01T02:09:50 | 216.25.90.0/24 | `` | `??????????????V?>/qs'<???V~???9^???7??????? ??_?;????_%??34???????'?????'????&?+` | TLS on the HTTP port |
 | 2027-01-01T02:09:15 | 104.152.52.0/24 | `GET` | `/` | Home page visit |
 | 2027-01-01T02:09:15 | 104.152.52.0/24 | `` | `????????????k??????0?.???aH????-sf??????o?? VR<????3?61=???;?p??.?&?@?t??6v????+` | TLS on the HTTP port |
-| 2027-01-01T02:08:25 | 151.241.100.0/24 | `GET` | `http://azenv.net/` | Open proxy check |
-| 2027-01-01T02:02:38 | 205.210.31.0/24 | `GET` | `/` | Self-identified scanner |
-| 2027-01-01T02:00:10 | 144.126.230.0/24 | `GET` | `/favicon.ico` | Home page visit |
-| 2027-01-01T02:00:09 | 144.126.230.0/24 | `GET` | `/` | Home page visit |
-| 2027-01-01T01:55:32 | 66.228.53.0/24 | `GET` | `/` | Home page visit |
-| 2027-01-01T01:55:07 | 173.255.212.0/24 | `GET` | `/` | Self-identified scanner |
-| 2027-01-01T01:53:11 | 190.2.145.0/24 | `GET` | `/admin/assets/images/support.png` | CMS or admin probe |
-| 2027-01-01T01:53:10 | 190.2.145.0/24 | `GET` | `/` | Home page visit |
 
 ## Attack categories
 
 | Category (ATT&CK) | Requests |
 |---|---|
 | Secret hunting (T1552.001) | 208 |
-| Other scan (T1595) | 153 |
-| Home page visit (T1595) | 131 |
+| Other scan (T1595) | 154 |
+| Home page visit (T1595) | 135 |
 | CMS or admin probe (T1595.003) | 68 |
-| Self-identified scanner (T1595) | 60 |
-| Product fingerprinting (T1595.002) | 44 |
+| Self-identified scanner (T1595) | 61 |
+| Product fingerprinting (T1595.002) | 46 |
 | TLS on the HTTP port (T1595) | 39 |
 | Other protocol probe (T1595) | 30 |
 | MCP server probe (T1595.003) | 12 |
@@ -56,11 +56,11 @@ Networks that requested `/.env`: 3. Networks that sent the bait password: 0 (non
 
 | Path | Requests |
 |---|---|
-| `/` | 154 |
+| `/` | 158 |
 | `/boaform/adminformLogout//boaform/admin/login.asp` | 24 |
-| `/favicon.ico` | 23 |
-| `/api/v1/version` | 9 |
-| `/@vite/client` | 7 |
+| `/favicon.ico` | 24 |
+| `/api/v1/version` | 10 |
+| `/@vite/client` | 8 |
 | `/.env` | 7 |
 | `????` | 6 |
 | `/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest` | 4 |
@@ -77,10 +77,10 @@ Networks that requested `/.env`: 3. Networks that sent the bait password: 0 (non
 | User agent | Requests |
 |---|---|
 | `Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko)` | 413 |
-| `-` | 97 |
-| `Mozilla/5.0` | 49 |
-| `Mozilla/5.0 (Macintosh; Intel Mac OS X 13_1) AppleWebKit/537.36 (KHTML, like Gec` | 34 |
-| `Mozilla/5.0 zgrab/0.x` | 25 |
+| `-` | 99 |
+| `Mozilla/5.0` | 51 |
+| `Mozilla/5.0 (Macintosh; Intel Mac OS X 13_1) AppleWebKit/537.36 (KHTML, like Gec` | 35 |
+| `Mozilla/5.0 zgrab/0.x` | 26 |
 | `Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)` | 23 |
 | `Go-http-client/1.1` | 10 |
 | `Mozilla/5.0 (compatible; AssetCollector/0.1)` | 10 |
@@ -118,5 +118,5 @@ Networks that requested `/.env`: 3. Networks that sent the bait password: 0 (non
 |---|---|
 | 2026-12-31 | 652 |
 | 2026-12-30 | 72 |
-| 2027-01-01 | 34 |
+| 2027-01-01 | 42 |
 
