@@ -3,7 +3,7 @@ Source addresses are cut to their network. Request bodies and headers are not li
 
 # Honeypot report
 
-Requests: 816. Unreadable lines: 0.
+Requests: 819. Unreadable lines: 0.
 
 ## Bait chain
 
@@ -13,6 +13,9 @@ Networks that requested `/.env`: 3. Networks that sent the bait password: 0 (non
 
 | Time (UTC) | Network | Method | Path | Category |
 |---|---|---|---|---|
+| 2027-01-01T10:46:20 | 172.239.64.0/24 | `GET` | `/` | Home page visit |
+| 2027-01-01T10:38:06 | 139.99.120.0/24 | `GET` | `/zzz` | Other scan |
+| 2027-01-01T10:08:00 | 63.182.46.0/24 | `GET` | `/@vite/client` | Product fingerprinting |
 | 2027-01-01T09:51:59 | 180.149.126.0/24 | `GET` | `/` | Home page visit |
 | 2027-01-01T09:49:49 | 66.132.172.0/24 | `GET` | `/app-ads.txt` | Self-identified scanner |
 | 2027-01-01T09:49:47 | 66.132.172.0/24 | `` | `?????????????!???????O????S?E?????h??v^c2?? ????4?a2??'>??!????N?>j)h????9???&??` | TLS on the HTTP port |
@@ -30,20 +33,17 @@ Networks that requested `/.env`: 3. Networks that sent the bait password: 0 (non
 | 2027-01-01T09:17:43 | 50.116.49.0/24 | `GET` | `/` | Home page visit |
 | 2027-01-01T09:11:04 | 65.49.1.0/24 | `` | `????{???w??J????????0n?1?mhI?"??l!??x"c-???????/?+???????????` | TLS on the HTTP port |
 | 2027-01-01T09:09:22 | 66.132.159.0/24 | `GET` | `/phpinfo` | Self-identified scanner |
-| 2027-01-01T09:09:22 | 66.132.159.0/24 | `` | `???????????n?e{_????H?*#xY??a????4?Z???8A?V ?{Ygx?+??\iD6Uh?????I????P???????&??` | TLS on the HTTP port |
-| 2027-01-01T09:09:19 | 66.132.159.0/24 | `GET` | `/favicon.ico` | Self-identified scanner |
-| 2027-01-01T09:09:19 | 66.132.159.0/24 | `` | `PRI * HTTP/2.0` | Other protocol probe |
 
 ## Attack categories
 
 | Category (ATT&CK) | Requests |
 |---|---|
 | Secret hunting (T1552.001) | 209 |
-| Home page visit (T1595) | 156 |
-| Other scan (T1595) | 155 |
+| Home page visit (T1595) | 157 |
+| Other scan (T1595) | 156 |
 | CMS or admin probe (T1595.003) | 70 |
 | Self-identified scanner (T1595) | 70 |
-| Product fingerprinting (T1595.002) | 50 |
+| Product fingerprinting (T1595.002) | 51 |
 | TLS on the HTTP port (T1595) | 46 |
 | Other protocol probe (T1595) | 33 |
 | MCP server probe (T1595.003) | 12 |
@@ -56,11 +56,11 @@ Networks that requested `/.env`: 3. Networks that sent the bait password: 0 (non
 
 | Path | Requests |
 |---|---|
-| `/` | 179 |
+| `/` | 180 |
 | `/favicon.ico` | 30 |
 | `/boaform/adminformLogout//boaform/admin/login.asp` | 24 |
 | `/api/v1/version` | 10 |
-| `/@vite/client` | 8 |
+| `/@vite/client` | 9 |
 | `/.env` | 7 |
 | `????` | 6 |
 | `/admin/config.php` | 6 |
@@ -78,8 +78,8 @@ Networks that requested `/.env`: 3. Networks that sent the bait password: 0 (non
 |---|---|
 | `Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko)` | 414 |
 | `-` | 112 |
-| `Mozilla/5.0` | 51 |
-| `Mozilla/5.0 (Macintosh; Intel Mac OS X 13_1) AppleWebKit/537.36 (KHTML, like Gec` | 41 |
+| `Mozilla/5.0` | 52 |
+| `Mozilla/5.0 (Macintosh; Intel Mac OS X 13_1) AppleWebKit/537.36 (KHTML, like Gec` | 42 |
 | `Mozilla/5.0 zgrab/0.x` | 28 |
 | `Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)` | 23 |
 | `Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126` | 10 |
@@ -117,6 +117,6 @@ Networks that requested `/.env`: 3. Networks that sent the bait password: 0 (non
 | Day | Requests |
 |---|---|
 | 2026-12-31 | 652 |
-| 2027-01-01 | 92 |
+| 2027-01-01 | 95 |
 | 2026-12-30 | 72 |
 
