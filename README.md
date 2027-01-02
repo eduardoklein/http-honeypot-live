@@ -3,7 +3,7 @@ Source addresses are cut to their network. Request bodies and headers are not li
 
 # Honeypot report
 
-Requests: 1368. Unreadable lines: 0.
+Requests: 1375. Unreadable lines: 0.
 
 ## Bait chain
 
@@ -13,6 +13,13 @@ Networks that requested `/.env`: 6. Networks that sent the bait password: 0 (non
 
 | Time (UTC) | Network | Method | Path | Category |
 |---|---|---|---|---|
+| 2027-01-02T09:52:40 | 141.98.11.0/24 | `GET` | `/dvr/brief.xml` | Other scan |
+| 2027-01-02T09:48:54 | 45.156.87.0/24 | `GET` | `/` | Home page visit |
+| 2027-01-02T09:48:51 | 45.156.87.0/24 | `` | `???????????W??????-????6?????k???%b???6^ ?? ??P??8O(g,$q?g?7????9?y>??n??w???2?+` | TLS on the HTTP port |
+| 2027-01-02T09:34:12 | 66.228.53.0/24 | `GET` | `/` | Home page visit |
+| 2027-01-02T09:23:20 | 34.77.86.0/24 | `GET` | `/` | Home page visit |
+| 2027-01-02T09:22:13 | 223.123.47.0/24 | `POST` | `/GponForm/diag_Form?images/` | Command injection |
+| 2027-01-02T09:19:45 | 172.232.108.0/24 | `GET` | `/` | Home page visit |
 | 2027-01-02T08:59:24 | 47.89.193.0/24 | `GET` | `/static/admin/javascript/hetong.js` | CMS or admin probe |
 | 2027-01-02T08:59:24 | 47.254.16.0/24 | `GET` | `/Public/home/js/check.js` | Other scan |
 | 2027-01-02T08:50:47 | 45.194.92.0/24 | `GET` | `/` | Home page visit |
@@ -26,27 +33,20 @@ Networks that requested `/.env`: 6. Networks that sent the bait password: 0 (non
 | 2027-01-02T08:10:53 | 2.57.122.0/24 | `GET` | `/` | Home page visit |
 | 2027-01-02T08:03:27 | 161.97.110.0/24 | `GET` | `/api/v1/version` | Product fingerprinting |
 | 2027-01-02T08:03:27 | 161.97.110.0/24 | `GET` | `/@vite/client` | Product fingerprinting |
-| 2027-01-02T07:56:00 | 172.104.11.0/24 | `GET` | `/` | Home page visit |
-| 2027-01-02T07:39:26 | 190.2.145.0/24 | `GET` | `/admin/config.php` | CMS or admin probe |
-| 2027-01-02T07:38:33 | 198.74.56.0/24 | `GET` | `/` | Home page visit |
-| 2027-01-02T07:22:50 | 104.152.52.0/24 | `GET` | `/` | Home page visit |
-| 2027-01-02T07:22:50 | 104.152.52.0/24 | `` | `????????????X????-X??????0!uR#?s????*]?C\?g ?Im??` | TLS on the HTTP port |
-| 2027-01-02T07:00:21 | 180.149.125.0/24 | `GET` | `/c/` | Other scan |
-| 2027-01-02T06:57:57 | 172.104.11.0/24 | `GET` | `/` | Home page visit |
 
 ## Attack categories
 
 | Category (ATT&CK) | Requests |
 |---|---|
-| Home page visit (T1595) | 254 |
-| Other scan (T1595) | 252 |
+| Home page visit (T1595) | 258 |
+| Other scan (T1595) | 253 |
 | Secret hunting (T1552.001) | 231 |
 | Path traversal (T1190) | 115 |
 | CMS or admin probe (T1595.003) | 109 |
 | Self-identified scanner (T1595) | 107 |
 | Product fingerprinting (T1595.002) | 91 |
-| TLS on the HTTP port (T1595) | 72 |
-| Command injection (T1190) | 68 |
+| TLS on the HTTP port (T1595) | 73 |
+| Command injection (T1190) | 69 |
 | Other protocol probe (T1595) | 41 |
 | MCP server probe (T1595.003) | 16 |
 | RDP probe (T1595) | 6 |
@@ -57,7 +57,7 @@ Networks that requested `/.env`: 6. Networks that sent the bait password: 0 (non
 
 | Path | Requests |
 |---|---|
-| `/` | 288 |
+| `/` | 292 |
 | `/favicon.ico` | 50 |
 | `/boaform/adminformLogout//boaform/admin/login.asp` | 24 |
 | `/api/v1/version` | 16 |
@@ -78,10 +78,10 @@ Networks that requested `/.env`: 6. Networks that sent the bait password: 0 (non
 | User agent | Requests |
 |---|---|
 | `Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko)` | 566 |
-| `-` | 161 |
+| `-` | 163 |
 | `Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/12` | 80 |
-| `Mozilla/5.0` | 66 |
-| `Mozilla/5.0 (Macintosh; Intel Mac OS X 13_1) AppleWebKit/537.36 (KHTML, like Gec` | 64 |
+| `Mozilla/5.0` | 67 |
+| `Mozilla/5.0 (Macintosh; Intel Mac OS X 13_1) AppleWebKit/537.36 (KHTML, like Gec` | 65 |
 | `Mozilla/5.0 zgrab/0.x` | 39 |
 | `Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like ` | 35 |
 | `Mozilla/5.0 (Linux; Android 14; Pixel 8 Pro) AppleWebKit/537.36 (KHTML, like Gec` | 35 |
@@ -119,6 +119,6 @@ Networks that requested `/.env`: 6. Networks that sent the bait password: 0 (non
 |---|---|
 | 2026-12-31 | 652 |
 | 2027-01-01 | 370 |
-| 2027-01-02 | 274 |
+| 2027-01-02 | 281 |
 | 2026-12-30 | 72 |
 
