@@ -3,7 +3,7 @@ Source addresses are cut to their network. Request bodies and headers are not li
 
 # Honeypot report
 
-Requests: 1385. Unreadable lines: 0.
+Requests: 1393. Unreadable lines: 0.
 
 ## Bait chain
 
@@ -13,6 +13,14 @@ Networks that requested `/.env`: 6. Networks that sent the bait password: 0 (non
 
 | Time (UTC) | Network | Method | Path | Category |
 |---|---|---|---|---|
+| 2027-01-02T12:01:11 | 165.22.47.0/24 | `GET` | `/aab8` | Self-identified scanner |
+| 2027-01-02T12:01:10 | 165.22.47.0/24 | `GET` | `/aaa9` | Self-identified scanner |
+| 2027-01-02T11:38:26 | 172.104.11.0/24 | `GET` | `/` | Home page visit |
+| 2027-01-02T11:35:55 | 3.74.234.0/24 | `POST` | `/client/login` | Product fingerprinting |
+| 2027-01-02T11:33:54 | 80.19.129.0/24 | `GET` | `/nms_probe_319868.aspx` | Other scan |
+| 2027-01-02T11:33:54 | 80.19.129.0/24 | `POST` | `/` | Home page visit |
+| 2027-01-02T11:03:42 | 187.127.249.0/24 | `GET` | `/api/v1/version` | Product fingerprinting |
+| 2027-01-02T11:03:42 | 187.127.249.0/24 | `GET` | `/@vite/client` | Product fingerprinting |
 | 2027-01-02T10:57:42 | 216.180.246.0/24 | `GET` | `/admin/index.html` | CMS or admin probe |
 | 2027-01-02T10:57:38 | 216.180.246.0/24 | `GET` | `/manage/account/login` | Product fingerprinting |
 | 2027-01-02T10:57:33 | 216.180.246.0/24 | `GET` | `/login` | Product fingerprinting |
@@ -25,26 +33,18 @@ Networks that requested `/.env`: 6. Networks that sent the bait password: 0 (non
 | 2027-01-02T10:38:19 | 45.79.168.0/24 | `GET` | `/` | Self-identified scanner |
 | 2027-01-02T09:52:40 | 141.98.11.0/24 | `GET` | `/dvr/brief.xml` | Other scan |
 | 2027-01-02T09:48:54 | 45.156.87.0/24 | `GET` | `/` | Home page visit |
-| 2027-01-02T09:48:51 | 45.156.87.0/24 | `` | `???????????W??????-????6?????k???%b???6^ ?? ??P??8O(g,$q?g?7????9?y>??n??w???2?+` | TLS on the HTTP port |
-| 2027-01-02T09:34:12 | 66.228.53.0/24 | `GET` | `/` | Home page visit |
-| 2027-01-02T09:23:20 | 34.77.86.0/24 | `GET` | `/` | Home page visit |
-| 2027-01-02T09:22:13 | 223.123.47.0/24 | `POST` | `/GponForm/diag_Form?images/` | Command injection |
-| 2027-01-02T09:19:45 | 172.232.108.0/24 | `GET` | `/` | Home page visit |
-| 2027-01-02T08:59:24 | 47.89.193.0/24 | `GET` | `/static/admin/javascript/hetong.js` | CMS or admin probe |
-| 2027-01-02T08:59:24 | 47.254.16.0/24 | `GET` | `/Public/home/js/check.js` | Other scan |
-| 2027-01-02T08:50:47 | 45.194.92.0/24 | `GET` | `/` | Home page visit |
 
 ## Attack categories
 
 | Category (ATT&CK) | Requests |
 |---|---|
-| Home page visit (T1595) | 260 |
-| Other scan (T1595) | 253 |
+| Home page visit (T1595) | 262 |
+| Other scan (T1595) | 254 |
 | Secret hunting (T1552.001) | 231 |
 | Path traversal (T1190) | 115 |
-| Self-identified scanner (T1595) | 111 |
+| Self-identified scanner (T1595) | 113 |
 | CMS or admin probe (T1595.003) | 110 |
-| Product fingerprinting (T1595.002) | 93 |
+| Product fingerprinting (T1595.002) | 96 |
 | TLS on the HTTP port (T1595) | 74 |
 | Command injection (T1190) | 69 |
 | Other protocol probe (T1595) | 41 |
@@ -57,11 +57,11 @@ Networks that requested `/.env`: 6. Networks that sent the bait password: 0 (non
 
 | Path | Requests |
 |---|---|
-| `/` | 298 |
+| `/` | 300 |
 | `/favicon.ico` | 50 |
 | `/boaform/adminformLogout//boaform/admin/login.asp` | 24 |
-| `/api/v1/version` | 16 |
-| `/@vite/client` | 13 |
+| `/api/v1/version` | 17 |
+| `/@vite/client` | 14 |
 | `/.env` | 13 |
 | `????` | 10 |
 | `PRI * HTTP/2.0` | 9 |
@@ -78,11 +78,11 @@ Networks that requested `/.env`: 6. Networks that sent the bait password: 0 (non
 | User agent | Requests |
 |---|---|
 | `Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko)` | 566 |
-| `-` | 164 |
+| `-` | 166 |
 | `Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/12` | 80 |
-| `Mozilla/5.0` | 68 |
-| `Mozilla/5.0 (Macintosh; Intel Mac OS X 13_1) AppleWebKit/537.36 (KHTML, like Gec` | 66 |
-| `Mozilla/5.0 zgrab/0.x` | 40 |
+| `Mozilla/5.0` | 70 |
+| `Mozilla/5.0 (Macintosh; Intel Mac OS X 13_1) AppleWebKit/537.36 (KHTML, like Gec` | 67 |
+| `Mozilla/5.0 zgrab/0.x` | 42 |
 | `Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like ` | 35 |
 | `Mozilla/5.0 (Linux; Android 14; Pixel 8 Pro) AppleWebKit/537.36 (KHTML, like Gec` | 35 |
 | `Mozilla/5.0 (iPhone; CPU iPhone OS 17_4_1 like Mac OS X) AppleWebKit/605.1.15 (K` | 35 |
@@ -104,9 +104,9 @@ Networks that requested `/.env`: 6. Networks that sent the bait password: 0 (non
 | 134.122.66.0/24 | 36 |
 | 216.180.246.0/24 | 23 |
 | 172.236.228.0/24 | 18 |
+| 172.104.11.0/24 | 14 |
 | 190.2.145.0/24 | 14 |
 | 66.132.195.0/24 | 14 |
-| 172.104.11.0/24 | 13 |
 | 2.26.172.0/24 | 10 |
 | 45.194.92.0/24 | 10 |
 | 47.242.74.0/24 | 10 |
@@ -119,6 +119,6 @@ Networks that requested `/.env`: 6. Networks that sent the bait password: 0 (non
 |---|---|
 | 2026-12-31 | 652 |
 | 2027-01-01 | 370 |
-| 2027-01-02 | 291 |
+| 2027-01-02 | 299 |
 | 2026-12-30 | 72 |
 
