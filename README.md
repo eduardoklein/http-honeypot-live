@@ -3,7 +3,7 @@ Source addresses are cut to their network. Request bodies and headers are not li
 
 # Honeypot report
 
-Requests: 1357. Unreadable lines: 0.
+Requests: 1368. Unreadable lines: 0.
 
 ## Bait chain
 
@@ -13,6 +13,17 @@ Networks that requested `/.env`: 6. Networks that sent the bait password: 0 (non
 
 | Time (UTC) | Network | Method | Path | Category |
 |---|---|---|---|---|
+| 2027-01-02T08:59:24 | 47.89.193.0/24 | `GET` | `/static/admin/javascript/hetong.js` | CMS or admin probe |
+| 2027-01-02T08:59:24 | 47.254.16.0/24 | `GET` | `/Public/home/js/check.js` | Other scan |
+| 2027-01-02T08:50:47 | 45.194.92.0/24 | `GET` | `/` | Home page visit |
+| 2027-01-02T08:49:07 | 172.236.228.0/24 | `GET` | `/` | Home page visit |
+| 2027-01-02T08:40:22 | 134.122.132.0/24 | `GET` | `/` | Home page visit |
+| 2027-01-02T08:34:34 | 45.79.211.0/24 | `GET` | `/` | Self-identified scanner |
+| 2027-01-02T08:24:02 | 37.72.140.0/24 | `GET` | `/nms_probe_f8be4062.aspx` | Other scan |
+| 2027-01-02T08:24:02 | 37.72.140.0/24 | `GET` | `/` | Home page visit |
+| 2027-01-02T08:22:57 | 195.182.16.0/24 | `GET` | `/dvr/brief.xml` | Other scan |
+| 2027-01-02T08:17:18 | 216.25.89.0/24 | `GET` | `/` | Self-identified scanner |
+| 2027-01-02T08:10:53 | 2.57.122.0/24 | `GET` | `/` | Home page visit |
 | 2027-01-02T08:03:27 | 161.97.110.0/24 | `GET` | `/api/v1/version` | Product fingerprinting |
 | 2027-01-02T08:03:27 | 161.97.110.0/24 | `GET` | `/@vite/client` | Product fingerprinting |
 | 2027-01-02T07:56:00 | 172.104.11.0/24 | `GET` | `/` | Home page visit |
@@ -22,28 +33,17 @@ Networks that requested `/.env`: 6. Networks that sent the bait password: 0 (non
 | 2027-01-02T07:22:50 | 104.152.52.0/24 | `` | `????????????X????-X??????0!uR#?s????*]?C\?g ?Im??` | TLS on the HTTP port |
 | 2027-01-02T07:00:21 | 180.149.125.0/24 | `GET` | `/c/` | Other scan |
 | 2027-01-02T06:57:57 | 172.104.11.0/24 | `GET` | `/` | Home page visit |
-| 2027-01-02T06:52:12 | 66.132.195.0/24 | `GET` | `/app-ads.txt` | Self-identified scanner |
-| 2027-01-02T06:52:11 | 66.132.195.0/24 | `` | `????????????4???]Z??,{???[?????????M;?????? >H ?E???? ???8????q???{???<Vv????&??` | TLS on the HTTP port |
-| 2027-01-02T06:52:03 | 66.132.195.0/24 | `GET` | `/favicon.ico` | Self-identified scanner |
-| 2027-01-02T06:52:02 | 66.132.195.0/24 | `` | `PRI * HTTP/2.0` | Other protocol probe |
-| 2027-01-02T06:52:02 | 66.132.195.0/24 | `GET` | `/` | Self-identified scanner |
-| 2027-01-02T06:52:01 | 66.132.195.0/24 | `` | `???????????S???? ????(Y?k?` | TLS on the HTTP port |
-| 2027-01-02T06:47:27 | 138.197.47.0/24 | `GET` | `/favicon.ico` | Home page visit |
-| 2027-01-02T06:47:26 | 138.197.47.0/24 | `GET` | `/` | Home page visit |
-| 2027-01-02T06:36:39 | 45.56.79.0/24 | `GET` | `/` | Self-identified scanner |
-| 2027-01-02T06:28:11 | 172.239.71.0/24 | `GET` | `/` | Home page visit |
-| 2027-01-02T06:17:02 | 208.68.39.0/24 | `GET` | `/security.txt` | Other scan |
 
 ## Attack categories
 
 | Category (ATT&CK) | Requests |
 |---|---|
-| Home page visit (T1595) | 249 |
-| Other scan (T1595) | 249 |
+| Home page visit (T1595) | 254 |
+| Other scan (T1595) | 252 |
 | Secret hunting (T1552.001) | 231 |
 | Path traversal (T1190) | 115 |
-| CMS or admin probe (T1595.003) | 108 |
-| Self-identified scanner (T1595) | 105 |
+| CMS or admin probe (T1595.003) | 109 |
+| Self-identified scanner (T1595) | 107 |
 | Product fingerprinting (T1595.002) | 91 |
 | TLS on the HTTP port (T1595) | 72 |
 | Command injection (T1190) | 68 |
@@ -57,7 +57,7 @@ Networks that requested `/.env`: 6. Networks that sent the bait password: 0 (non
 
 | Path | Requests |
 |---|---|
-| `/` | 281 |
+| `/` | 288 |
 | `/favicon.ico` | 50 |
 | `/boaform/adminformLogout//boaform/admin/login.asp` | 24 |
 | `/api/v1/version` | 16 |
@@ -78,11 +78,11 @@ Networks that requested `/.env`: 6. Networks that sent the bait password: 0 (non
 | User agent | Requests |
 |---|---|
 | `Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko)` | 566 |
-| `-` | 160 |
+| `-` | 161 |
 | `Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/12` | 80 |
-| `Mozilla/5.0` | 64 |
-| `Mozilla/5.0 (Macintosh; Intel Mac OS X 13_1) AppleWebKit/537.36 (KHTML, like Gec` | 63 |
-| `Mozilla/5.0 zgrab/0.x` | 38 |
+| `Mozilla/5.0` | 66 |
+| `Mozilla/5.0 (Macintosh; Intel Mac OS X 13_1) AppleWebKit/537.36 (KHTML, like Gec` | 64 |
+| `Mozilla/5.0 zgrab/0.x` | 39 |
 | `Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like ` | 35 |
 | `Mozilla/5.0 (Linux; Android 14; Pixel 8 Pro) AppleWebKit/537.36 (KHTML, like Gec` | 35 |
 | `Mozilla/5.0 (iPhone; CPU iPhone OS 17_4_1 like Mac OS X) AppleWebKit/605.1.15 (K` | 35 |
@@ -91,7 +91,7 @@ Networks that requested `/.env`: 6. Networks that sent the bait password: 0 (non
 | `Mozilla/5.0 (compatible; CensysInspect/1.1; +https://about.censys.io/)` | 19 |
 | `Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/15` | 16 |
 | `xfa1` | 15 |
-| `Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126` | 14 |
+| `Hello from Palo Alto Networks, find out more about our scans in https://docs-cor` | 14 |
 
 ## Top source networks
 
@@ -102,16 +102,16 @@ Networks that requested `/.env`: 6. Networks that sent the bait password: 0 (non
 | 98.170.135.0/24 | 95 |
 | 185.242.3.0/24 | 77 |
 | 134.122.66.0/24 | 36 |
-| 172.236.228.0/24 | 17 |
+| 172.236.228.0/24 | 18 |
 | 216.180.246.0/24 | 16 |
 | 190.2.145.0/24 | 14 |
 | 66.132.195.0/24 | 14 |
 | 172.104.11.0/24 | 13 |
 | 2.26.172.0/24 | 10 |
+| 45.194.92.0/24 | 10 |
 | 47.242.74.0/24 | 10 |
 | 199.165.159.0/24 | 10 |
 | 3.129.187.0/24 | 9 |
-| 45.194.92.0/24 | 9 |
 
 ## Requests per day
 
@@ -119,6 +119,6 @@ Networks that requested `/.env`: 6. Networks that sent the bait password: 0 (non
 |---|---|
 | 2026-12-31 | 652 |
 | 2027-01-01 | 370 |
-| 2027-01-02 | 263 |
+| 2027-01-02 | 274 |
 | 2026-12-30 | 72 |
 
